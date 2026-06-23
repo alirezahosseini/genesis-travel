@@ -1,0 +1,241 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "title": "Santorini Sunset",
+      "location": "Santorini, Greece",
+      "category": "beach",
+      "price": 1299,
+      "rating": 4.9,
+      "reviews": 328,
+      "image": "https://images.unsplash.com/photo-1613395877344-13d4c79e4284?w=800&q=80",
+      "description": "Experience the world-famous sunsets and white-washed architecture of Santorini.",
+      "duration": "5 days",
+      "guests": 2,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Bali Paradise",
+      "location": "Bali, Indonesia",
+      "category": "tropical",
+      "price": 899,
+      "rating": 4.8,
+      "reviews": 512,
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
+      "description": "Tropical beaches, lush rice terraces, and vibrant culture await in Bali.",
+      "duration": "7 days",
+      "guests": 2,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Swiss Alps Adventure",
+      "location": "Interlaken, Switzerland",
+      "category": "mountain",
+      "price": 1599,
+      "rating": 4.9,
+      "reviews": 245,
+      "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800&q=80",
+      "description": "Breathtaking mountain peaks, crystal lakes, and thrilling outdoor adventures.",
+      "duration": "6 days",
+      "guests": 2,
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Maldives Escape",
+      "location": "Malé Atoll, Maldives",
+      "category": "beach",
+      "price": 2199,
+      "rating": 4.9,
+      "reviews": 189,
+      "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80",
+      "description": "Overwater villas and pristine beaches in the ultimate tropical paradise.",
+      "duration": "5 days",
+      "guests": 2,
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Tokyo City Lights",
+      "location": "Tokyo, Japan",
+      "category": "city",
+      "price": 1499,
+      "rating": 4.7,
+      "reviews": 423,
+      "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
+      "description": "Immerse yourself in the perfect blend of ancient tradition and futuristic culture.",
+      "duration": "6 days",
+      "guests": 2,
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Patagonia Trek",
+      "location": "Patagonia, Chile",
+      "category": "mountain",
+      "price": 1799,
+      "rating": 4.8,
+      "reviews": 156,
+      "image": "https://images.unsplash.com/photo-1518182170546-0766bc6f9213?w=800&q=80",
+      "description": "Dramatic glaciers, towering peaks, and untouched wilderness adventures.",
+      "duration": "8 days",
+      "guests": 4,
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Dubai Luxury",
+      "location": "Dubai, UAE",
+      "category": "city",
+      "price": 1899,
+      "rating": 4.6,
+      "reviews": 298,
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80",
+      "description": "Experience ultra-luxury, world-class shopping, and desert adventures.",
+      "duration": "5 days",
+      "guests": 2,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Costa Rica Jungle",
+      "location": "Guanacaste, Costa Rica",
+      "category": "tropical",
+      "price": 1199,
+      "rating": 4.8,
+      "reviews": 267,
+      "image": "https://images.unsplash.com/photo-1518259102261-b40117eabbc9?w=800&q=80",
+      "description": "Rainforests, wildlife, and eco-adventures in a biodiversity hotspot.",
+      "duration": "6 days",
+      "guests": 3,
+      "featured": false
+    }
+  ],
+  "packages": [
+    {
+      "id": 1,
+      "title": "Romantic Honeymoon",
+      "category": "couple",
+      "price": 2499,
+      "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80",
+      "features": ["5-star resort", "Private dinner", "Spa treatment", "Airport transfer"],
+      "rating": 4.9,
+      "duration": "7 days"
+    },
+    {
+      "id": 2,
+      "title": "Family Adventure",
+      "category": "family",
+      "price": 1899,
+      "image": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&q=80",
+      "features": ["Kid-friendly hotel", "Theme park tickets", "Guided tours", "All meals"],
+      "rating": 4.7,
+      "duration": "6 days"
+    },
+    {
+      "id": 3,
+      "title": "Solo Explorer",
+      "category": "solo",
+      "price": 999,
+      "image": "https://images.unsplash.com/photo-1501555088652-021faa106b9b?w=800&q=80",
+      "features": ["Hostel stay", "City pass", "Walking tour", "24/7 support"],
+      "rating": 4.6,
+      "duration": "5 days"
+    },
+    {
+      "id": 4,
+      "title": "Luxury Retreat",
+      "category": "luxury",
+      "price": 3999,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+      "features": ["Villa with pool", "Private chef", "Butler service", "Helicopter tour"],
+      "rating": 5.0,
+      "duration": "7 days"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": 1,
+      "title": "10 Hidden Gems in Southeast Asia",
+      "excerpt": "Discover secret beaches, ancient temples, and local experiences off the beaten path.",
+      "image": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800&q=80",
+      "category": "Travel Tips",
+      "date": "Dec 1, 2024",
+      "readTime": "5 min read",
+      "author": "Sarah Mitchell"
+    },
+    {
+      "id": 2,
+      "title": "A Complete Guide to European Rail Passes",
+      "excerpt": "Everything you need to know about traveling Europe by train on any budget.",
+      "image": "https://images.unsplash.com/photo-1471623320832-752e8bbf8413?w=800&q=80",
+      "category": "Guides",
+      "date": "Nov 28, 2024",
+      "readTime": "8 min read",
+      "author": "James Cooper"
+    },
+    {
+      "id": 3,
+      "title": "Sustainable Travel: How to Explore Responsibly",
+      "excerpt": "Tips for reducing your carbon footprint while still seeing the world.",
+      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80",
+      "category": "Sustainability",
+      "date": "Nov 25, 2024",
+      "readTime": "6 min read",
+      "author": "Emma Watson"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Michael Anderson",
+      "role": "Adventure Traveler",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+      "content": "Genesis made our dream trip to Patagonia absolutely perfect. Every detail was handled flawlessly.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Jessica Lee",
+      "role": "Honeymooner",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+      "content": "The Maldives package exceeded all expectations. It was the honeymoon of our dreams.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "David Martinez",
+      "role": "Family Traveler",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80",
+      "content": "Traveling with kids can be stressful, but Genesis made it smooth and enjoyable for everyone.",
+      "rating": 5
+    }
+  ],
+  "navLinks": {
+    "landings": [
+      { "name": "Saas", "path": "/saas" },
+      { "name": "Travel", "path": "/travel" },
+      { "name": "Startup", "path": "/startup" },
+      { "name": "Enterprise", "path": "/enterprise" },
+      { "name": "E-Learning", "path": "/e-learning" },
+      { "name": "Real Estate", "path": "/real-estate" },
+      { "name": "Logistics", "path": "/logistics" },
+      { "name": "Agency", "path": "/agency" }
+    ],
+    "secondPages": [
+      { "name": "About", "path": "/about" },
+      { "name": "Pricing", "path": "/pricing" },
+      { "name": "Blog", "path": "/blog" },
+      { "name": "Contact", "path": "/contact" }
+    ],
+    "accountPages": [
+      { "name": "Sign Up", "path": "/signup" },
+      { "name": "Sign In", "path": "/signin" },
+      { "name": "Error", "path": "/error" },
+      { "name": "Password Reset", "path": "/password-reset" },
+      { "name": "Account General", "path": "/account" }
+    ]
+  }
+}
